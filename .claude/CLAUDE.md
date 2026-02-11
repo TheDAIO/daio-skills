@@ -38,3 +38,16 @@ Generates a structured, phase-based execution plan from a project description. D
 ```
 /plan_project Build a REST API for managing a book library
 ```
+
+### `/link_linear`
+Links a Linear team to the current project by parsing a team URL, adding integration details to `CLAUDE.md`, and installing the Linear MCP server.
+
+**Features:**
+- Parses Linear team URLs to extract workspace, team, and identifier
+- Adds or updates a Linear Integration section in the project's `CLAUDE.md`
+- Installs the Linear MCP server for issue management
+
+**Usage:**
+```
+/link_linear https://linear.app/myworkspace/team/ENG/all
+```
